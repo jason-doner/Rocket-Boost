@@ -86,7 +86,7 @@ public class CollisionHandler : MonoBehaviour
         }
         else if (Keyboard.current.cKey.wasPressedThisFrame)
         {
-            Debug.Log("c key was pressed.");
+            Debug.Log("c key was pressed");
             isCollidable = !isCollidable;
         }
     }
